@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Чарівна паличка</title>
+<style>
+html,body{margin:0;height:100%;background:radial-gradient(circle at 50% 35%,#2b1b5a,#07050f 75%);color:#efe9ff;font-family:-apple-system,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
+main{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:24px;box-sizing:border-box;touch-action:none}
+#star{font-size:110px;transition:transform .5s,text-shadow .5s;text-shadow:0 0 20px #b79bff}
+#star.on{transform:scale(1.35) rotate(25deg);text-shadow:0 0 60px #ffe9a8;transition-duration:.08s}
+button{font:600 20px -apple-system,sans-serif;padding:16px 34px;border:0;border-radius:40px;background:#ffe3a0;color:#241646}
+p{margin:0;opacity:.75;max-width:300px;line-height:1.4}
+label{opacity:.75;font-size:14px}input{display:block;width:220px;accent-color:#ffe3a0}
+.spark{position:fixed;pointer-events:none;color:#ffe9a8;animation:fly .9s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+</style>
+</head>
+<body>
+<main>
+  <div id="star">✦</div>
+  <button id="go">Увімкнути магію</button>
+  <p id="msg">Натисни кнопку, дозволь доступ до руху і махни телефоном. Тап по екрану теж дзвенить.</p>
+  <label>Чутливість<input id="sens" type="range" min="1" max="10" value="6"></label>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let ac,bus,last=0,listening=false,got=false,perms=null,permState=null;
+
+// Дозвіл від платформи (лише коли сторінка відкрита як артефакт)
+(async()=>{try{
+  if(!window.claude)return;
+  perms=await window.claude.use("permissions");
+  if(perms&&perms.state)permState=await perms.state("motion");
+}catch(e){}})();
+
+function initAudio(){
+  try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+  if(!ac){
+    ac=new (window.AudioContext||window.webkitAudioContext)();
+    const comp=ac.createDynamicsCompressor();comp.connect(ac.destination);
+    bus=ac.createGain();bus.gain.value=.5;bus.connect(comp);
+    const d=ac.createDelay(),fb=ac.createGain(),wet=ac.createGain();
+    d.delayTime.value=.17;fb.gain.value=.45;wet.gain.value=.5;
+    bus.connect(d);d.connect(fb);fb.connect(d);d.connect(wet);wet.connect(comp);
+  }
+  if(ac.state!=="running")ac.resume();
+}
+
+const NOTES=[1047,1175,1319,1568,1760,2093,2349,2637,3136,3520,4186];
+function bell(f,t,v){
+  [[1,1,1.6],[2.76,.35,.7],[5.4,.12,.35]].forEach(([m,a,len])=>{
+    if(f*m>16000)return;
+    const o=ac.createOscillator(),g=ac.createGain();
+    o.frequency.value=f*m*(1+(Math.random()-.5)*.004);
+    g.gain.setValueAtTime(0,t);
+    g.gain.linearRampToValueAtTime(v*a,t+.004);
+    g.gain.exponentialRampToValueAtTime(.0001,t+len);
+    o.connect(g);g.connect(bus);o.start(t);o.stop(t+len+.05);
+  });
+}
+function chime(power){
+  if(!ac)return;
+  const n=5+Math.round(power*9),up=Math.random()<.7;
+  let i=Math.floor(Math.random()*4);
+  if(!up)i=NOTES.length-1-i;
+  for(let k=0;k<n;k++){
+    bell(NOTES[Math.max(0,Math.min(NOTES.length-1,i))],ac.currentTime+k*(.055-power*.02),.09+power*.08);
+    i+=(up?1:-1)*(Math.random()<.8?1:2);
+    if(i>=NOTES.length||i<0)i=4+Math.floor(Math.random()*5);
+  }
+  sparkle(n);
+}
+function sparkle(n){
+  const s=$("star");s.classList.add("on");setTimeout(()=>s.classList.remove("on"),200);
+  const r=s.getBoundingClientRect();
+  for(let k=0;k<n;k++){
+    const e=document.createElement("span");e.className="spark";e.textContent="✦";
+    e.style.left=r.left+r.width/2+"px";e.style.top=r.top+r.height/2+"px";
+    e.style.setProperty("--x",(Math.random()-.5)*320+"px");
+    e.style.setProperty("--y",(Math.random()-.5)*420+"px");
+    document.body.appendChild(e);setTimeout(()=>e.remove(),900);
+  }
+}
+
+function onMotion(ev){
+  const a=ev.acceleration||{},r=ev.rotationRate||{};
+  if(a.x==null&&r.alpha==null)return;
+  got=true;
+  const s=+$("sens").value;
+  const acc=Math.hypot(a.x||0,a.y||0,a.z||0);          // м/с²
+  const rot=Math.hypot(r.alpha||0,r.beta||0,r.gamma||0); // °/с
+  const k=Math.max(acc/(16-s*1.4),rot/(380-s*32));
+  const now=performance.now();
+  if(k>1&&now-last>380){last=now;chime(Math.min(1,(k-1)/2))}
+}
+
+$("go").onclick=async()=>{
+  initAudio();chime(.3);
+  const msg=$("msg");
+  try{
+    if(perms&&permState!=="granted"){
+      const res=await perms.request(["motion"]); // після дозволу сторінка перезавантажиться
+      permState=await perms.state("motion");
+      if(permState!=="granted"){msg.textContent="Доступ до руху тут недоступний. Відкрий сторінку в Safari.";return}
+    }
+    if(window.DeviceMotionEvent&&DeviceMotionEvent.requestPermission){
+      if(await DeviceMotionEvent.requestPermission()!=="granted"){msg.textContent="Рух заборонено. Закрий вкладку, відкрий знову і натисни «Дозволити».";return}
+    }
+    if(!listening){listening=true;addEventListener("devicemotion",onMotion)}
+    msg.textContent="Махай паличкою ✨";$("go").style.display="none";
+    setTimeout(()=>{if(!got){msg.textContent="Датчик руху мовчить. Відкрий цю сторінку в Safari на iPhone, не всередині застосунку.";$("go").style.display=""}},1500);
+    try{await navigator.wakeLock.request("screen")}catch(e){}
+  }catch(e){
+    msg.textContent="Не вдалося отримати доступ до руху. Відкрий у Safari і натисни кнопку ще раз.";
+  }
+};
+document.querySelector("main").addEventListener("pointerdown",e=>{
+  if(e.target.closest("button,input,label"))return;
+  initAudio();chime(.3);
+});
+document.addEventListener("visibilitychange",()=>{
+  if(!document.hidden&&ac){ac.resume();navigator.wakeLock&&navigator.wakeLock.request("screen").catch(()=>{})}
+});
+</script>
+</body>
+</html>
