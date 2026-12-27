@@ -1,5 +1,77 @@
 [
   {
+    "id": "932bb416aafe7b85",
+    "title": "Is by humans, for humans and about humans – statement of purpose",
+    "summary": "Article URL: https://sic.pm/about/purpose/ Comments URL: https://news.ycombinator.com/item?id=51069310 Points: 14 # Comments: 1",
+    "url": "https://sic.pm/about/purpose/",
+    "source": "Hacker News",
+    "category": "tech",
+    "lang": "en",
+    "published": "2026-12-27T01:59:18+00:00",
+    "fetched": "2026-12-27T02:47:12+00:00",
+    "image": null
+  },
+  {
+    "id": "52f3fcff755b60fd",
+    "title": "Росіяни вдарили по Балаклії на Харківщині: на місці працюють екстрені служби",
+    "summary": "Уночі 27 грудня завдано удару по мікрорайону Балаклії в Харківській області. Екстрені служби працюють, інформації про постраждалих немає.",
+    "url": "https://www.pravda.com.ua/news/2026/12/27/8069567/",
+    "source": "Українська правда",
+    "category": "ukraine",
+    "lang": "uk",
+    "published": "2026-12-27T00:29:00+00:00",
+    "fetched": "2026-12-27T02:47:07+00:00",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/0/3/985125/03646e7565a71ad96b63a8560070dba7.jpeg"
+  },
+  {
+    "id": "1ca0ca857d1bab83",
+    "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+    "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 37 # Comments: 8",
+    "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+    "source": "Hacker News",
+    "category": "tech",
+    "lang": "en",
+    "published": "2026-12-27T00:26:40+00:00",
+    "fetched": "2026-12-27T02:47:12+00:00",
+    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-all-solid-state-EV-battery-timeline.jpeg?quality=82&strip=all&resize=1200,628"
+  },
+  {
+    "id": "2f5230708a28f4fb",
+    "title": "ОБСЄ визначила кандидатури країн для головування протягом наступних чотирьох років",
+    "summary": "ОБСЄ погодила головування для Норвегії, Азербайджану, Австрії та Вірменії на 2027-2030 роки. Проєкт рішення – на процедурі \"мовчання\".",
+    "url": "https://www.pravda.com.ua/news/2026/12/27/8069568/",
+    "source": "Українська правда",
+    "category": "ukraine",
+    "lang": "uk",
+    "published": "2026-12-27T00:15:00+00:00",
+    "fetched": "2026-12-27T02:47:07+00:00",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/3/3/985126/332b93a736c25bea70784a436245e92c.jpeg"
+  },
+  {
+    "id": "d3021ff35d073b1c",
+    "title": "РФ атакувала Рівненщину: пошкоджено житлові будинки, постраждала людина",
+    "summary": "Внаслідок удару по Рівненській області 26 грудня травмована людина, пошкоджені будинки, магазин, підприємство, лінія електропередач та вантажівка.",
+    "url": "https://www.pravda.com.ua/news/2026/12/27/8069543/",
+    "source": "Українська правда",
+    "category": "ukraine",
+    "lang": "uk",
+    "published": "2026-12-26T23:29:00+00:00",
+    "fetched": "2026-12-27T02:47:07+00:00",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/4/985119/74914908c3f85c28ec9956ec5fb6f379.jpeg"
+  },
+  {
+    "id": "4bc9c7aa43fcd1f8",
+    "title": "The Art of the Holzhausen",
+    "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 35 # Comments: 6",
+    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "source": "Hacker News",
+    "category": "tech",
+    "lang": "en",
+    "published": "2026-12-26T23:19:56+00:00",
+    "fetched": "2026-12-27T02:47:12+00:00",
+    "image": "https://compote.slate.com/images/b3189313-5bf1-451c-b537-6e1d3c0a444c.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560"
+  },
+  {
     "id": "f163061b81bb48c6",
     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
@@ -10,6 +82,18 @@
     "published": "2026-12-26T23:19:31+00:00",
     "fetched": "2026-12-26T23:28:38+00:00",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+    "id": "66e9883b591aa38b",
+    "title": "У Слов'янську росіяни зруйнували житловий будинок: загинула жінка, четверо постраждали",
+    "summary": "У Слов'янську на Донеччині після авіаудару з-під завалів дістали загиблу жінку, врятували чоловіка, постраждали ще троє людей. Завершено рятувальні роботи.",
+    "url": "https://www.pravda.com.ua/news/2026/12/27/8069566/",
+    "source": "Українська правда",
+    "category": "ukraine",
+    "lang": "uk",
+    "published": "2026-12-26T23:14:00+00:00",
+    "fetched": "2026-12-27T02:47:07+00:00",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/9/985115/4970835306e90dd5d321f7fa995aa3b1.jpeg"
   },
   {
     "id": "a0a91dbf768d89c6",
@@ -310,6 +394,18 @@
     "published": "2026-12-26T20:02:00+00:00",
     "fetched": "2026-12-26T23:28:38+00:00",
     "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/d/985069/ad4ec8f37f809038ca1d39199f431811.jpeg"
+  },
+  {
+    "id": "dc29c70000d534f3",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 7 # Comments: 0",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "source": "Hacker News",
+    "category": "tech",
+    "lang": "en",
+    "published": "2026-12-26T20:01:22+00:00",
+    "fetched": "2026-12-27T02:47:12+00:00",
+    "image": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png"
   },
   {
     "id": "4a632dec5b0ce746",
@@ -840,6 +936,18 @@
     "image": "https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png"
   },
   {
+    "id": "f6b7e9835cfb9762",
+    "title": "How BART Works",
+    "summary": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 8 # Comments: 4",
+    "url": "https://gaissmai.github.io/bart/",
+    "source": "Hacker News",
+    "category": "tech",
+    "lang": "en",
+    "published": "2026-12-26T16:00:24+00:00",
+    "fetched": "2026-12-27T02:47:12+00:00",
+    "image": null
+  },
+  {
     "id": "b26dd95c8a718c6b",
     "title": "If using Opus 5.6, check your projects and skills with a different provider",
     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 343 # Comments: 149",
@@ -1174,6 +1282,18 @@
     "published": "2026-12-26T13:33:00+00:00",
     "fetched": "2026-12-26T15:09:07+00:00",
     "image": "https://img.eurointegration.com.ua/images/doc/6/a/6acd8b8--------------.jpg"
+  },
+  {
+    "id": "0e34bc7fc1b2862f",
+    "title": "Publishing Git repos with a static site generator",
+    "summary": "Article URL: https://alexwlchan.net/2026/static-git/ Comments URL: https://news.ycombinator.com/item?id=51060847 Points: 3 # Comments: 3",
+    "url": "https://alexwlchan.net/2026/static-git/",
+    "source": "Hacker News",
+    "category": "tech",
+    "lang": "en",
+    "published": "2026-12-26T13:31:03+00:00",
+    "fetched": "2026-12-27T02:47:12+00:00",
+    "image": "https://alexwlchan.net/images/cards/2026/static-git.jpg"
   },
   {
     "id": "1e13f03d8ec64dea",
@@ -29218,113 +29338,5 @@
     "published": "2026-12-13T02:51:43+00:00",
     "fetched": "2026-12-13T06:46:51+00:00",
     "image": "https://unmitigatedrisk.com/images/ryan-hurst.jpg"
-  },
-  {
-    "id": "0b31c7984ef0bf53",
-    "title": "Росіяни атакували Полтаву: пошкоджені житлові будинки, є поранена людина",
-    "summary": "Внаслідок атаки дрона по Полтаві пошкоджено та зруйновано будинки у трьох районах, одну людину госпіталізовано, рятувальники врятували двох осіб.",
-    "url": "https://www.pravda.com.ua/news/2026/12/13/8067496/",
-    "source": "Українська правда",
-    "category": "ukraine",
-    "lang": "uk",
-    "published": "2026-12-13T02:43:00+00:00",
-    "fetched": "2026-12-13T06:46:48+00:00",
-    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/5/976392/d530fa4bded643552879ecc9f8e02af6.jpeg"
-  },
-  {
-    "id": "c811af188dbcabf1",
-    "title": "Escaped tiger recaptured alive in India after a week on loose",
-    "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-    "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "world",
-    "lang": "en",
-    "published": "2026-12-13T02:25:54+00:00",
-    "fetched": "2026-12-13T06:46:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg"
-  },
-  {
-    "id": "b536b7232e57427b",
-    "title": "Politico: Трамп підписав тимчасовий бюджет, щоб уникнути шатдауну на свята",
-    "summary": "Президент Дональд Трамп затвердив законопроєкт, який гарантує роботу федеральних органів до 19 березня 2027 року",
-    "url": "https://www.pravda.com.ua/news/2026/12/13/8067498/",
-    "source": "Українська правда",
-    "category": "ukraine",
-    "lang": "uk",
-    "published": "2026-12-13T01:23:00+00:00",
-    "fetched": "2026-12-13T06:46:48+00:00",
-    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/b/4/976397/b4f199b742bcb2e701bd1b59a54fa8a2.jpeg"
-  },
-  {
-    "id": "f44c2232bc72c4ec",
-    "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-    "summary": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL:…",
-    "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-    "source": "Hacker News",
-    "category": "tech",
-    "lang": "en",
-    "published": "2026-12-13T01:05:38+00:00",
-    "fetched": "2026-12-13T06:46:51+00:00",
-    "image": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg"
-  },
-  {
-    "id": "0cbc633c77819e58",
-    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "summary": "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Comments URL: https://news.ycombinator.com/item?id=50871717 Points: 64 # Comments: 8",
-    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-    "source": "Hacker News",
-    "category": "tech",
-    "lang": "en",
-    "published": "2026-12-13T01:03:29+00:00",
-    "fetched": "2026-12-13T06:46:51+00:00",
-    "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-76.png"
-  },
-  {
-    "id": "6f77ca207fc69b16",
-    "title": "Армія РФ вдарила по Одесі: зруйнований приватний будинок",
-    "summary": "У ніч на 13 грудня російські війська обстріляли Одесу, руйнування у приватному будинку.",
-    "url": "https://www.pravda.com.ua/news/2026/12/13/8067497/",
-    "source": "Українська правда",
-    "category": "ukraine",
-    "lang": "uk",
-    "published": "2026-12-13T00:54:00+00:00",
-    "fetched": "2026-12-13T06:46:48+00:00",
-    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/2/976396/e2d1412335c170ff37ef7257f522935e.jpeg"
-  },
-  {
-    "id": "40e34f264d166ccd",
-    "title": "Installing PWA just became way easier",
-    "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 140 # Comments: 42",
-    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-    "source": "Hacker News",
-    "category": "tech",
-    "lang": "en",
-    "published": "2026-12-13T00:21:40+00:00",
-    "fetched": "2026-12-13T06:46:51+00:00",
-    "image": "https://winblogs.thesourcemediaassets.com/sites/33/2020/09/Edge-Hero-scaled.jpg"
-  },
-  {
-    "id": "02ecface52efee04",
-    "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-    "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "world",
-    "lang": "en",
-    "published": "2026-12-13T00:13:23+00:00",
-    "fetched": "2026-12-13T06:46:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
-  },
-  {
-    "id": "78725055b72c4574",
-    "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-    "summary": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-    "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "category": "world",
-    "lang": "en",
-    "published": "2026-12-13T00:02:27+00:00",
-    "fetched": "2026-12-13T06:46:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg"
   }
 ]
